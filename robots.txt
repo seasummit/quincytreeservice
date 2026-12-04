@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quincytreeservice.com/sitemap.xml
